@@ -53,7 +53,7 @@ Please **contribute**! Read the [contribution guidelines](contributing.md) first
 
 ## Patristics
 
-- PLACEHOLDER (contributions are needed)
+- [Eastern Fathers Search](https://github.com/gparampil/eastern-fathers-search) - Search 28 public-domain volumes of the Eastern Church Fathers by meaning, with a citation for every passage. Source code and passage data included.
 
 ## Medieval Theology
 
